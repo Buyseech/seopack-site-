@@ -593,3 +593,32 @@ a:hover{color:var(--accent-hover)}
 .sp-order-card .sp-btn-full{margin-top:24px}
 .sp-ask{margin-top:18px;font-size:16px;color:var(--soft);text-align:center}
 .sp-ask a{font-weight:700}
+
+/* Hero v2: centered, one message */
+.sp-hero2{position:relative;overflow-x:clip;display:flex;align-items:center;min-height:calc(100vh - 78px);min-height:calc(100svh - 78px);padding-block:64px;text-align:center}
+.sp-hero2 .glow{width:760px;height:760px}
+.sp-hero2-in{position:relative;z-index:2;width:100%}
+.sp-hero2 h1{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.95;color:#fff}
+.sp-hero2 h1{container-type:inline-size}
+.sp-hero2 h1 .ln,.sp-hero2 h1 .yl{display:block;white-space:nowrap}
+.sp-hero2 h1 .ln{font-size:min(13.4cqi,160px)}
+.sp-hero2 h1 .yl{font-size:min(13.4cqi,160px);color:var(--accent)}
+.sp-hero2-lede{max-width:860px;text-wrap:balance;margin:28px auto 0;font-size:clamp(19px,1.8vw,24px);color:var(--soft)}
+.sp-ctas--center{justify-content:center;margin-top:40px}
+@media (max-width:560px){.sp-hero2{min-height:auto;padding-block:72px 80px}.sp-ctas--center .btn{width:100%}}
+
+/* Intro module under the hero */
+.sp-intro{display:flex;flex-wrap:wrap;align-items:center;gap:56px;padding-block:var(--sec)}
+.sp-intro-copy{flex:1 1 520px;min-width:0}
+.sp-intro-h{container-type:inline-size}
+.sp-intro-h .w,.sp-intro-h .y{display:block;white-space:nowrap;font-size:8.6cqi;line-height:1.02}
+.sp-intro-h .w{color:#fff}
+.sp-intro-h .y{color:var(--accent)}
+.sp-intro .sp-gets{padding-top:0}
+
+/* Phones: no buttons in the hero (the header button is always visible); full-width buttons in the intro */
+@media (max-width:560px){
+  .sp-hero2 .sp-ctas--center{display:none}
+  .sp-hero2{padding-block:64px 72px}
+  .sp-intro-copy .sp-ctas .btn{width:100%}
+}
