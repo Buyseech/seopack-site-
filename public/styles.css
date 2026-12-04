@@ -576,3 +576,20 @@ a:hover{color:var(--accent-hover)}
 .sp-qa summary::after{content:"+";flex:none;font-family:var(--display);font-size:34px;line-height:1;color:var(--accent);transition:transform .2s}
 .sp-qa details[open] summary::after{transform:rotate(45deg)}
 .sp-qa details p{padding:0 0 22px;font-size:18px;color:var(--soft)}
+
+/* Hero headline: two lines, sized to the column */
+.sp-hero h1{container-type:inline-size}
+.sp-hero h1 .ln,.sp-hero h1 .yl{display:block;white-space:nowrap}
+.sp-hero h1 .ln{font-size:11.2cqi;line-height:1;color:#fff}
+.sp-hero h1 .yl{font-size:9.2cqi;line-height:1;margin-top:.08em;color:var(--accent)}
+
+/* Problem: bordered card instead of pills */
+.sp-prob-card{background:var(--bg-card);border:1px solid var(--line-form);border-top:4px solid var(--accent);border-radius:8px;padding:32px;text-align:left}
+.sp-prob-card .markets-lede{margin:0;text-align:left}
+.sp-prob-card .sp-inhouse{margin-top:24px}
+@media (max-width:560px){.sp-prob-card{padding:24px 20px}}
+
+/* Order card */
+.sp-order-card .sp-btn-full{margin-top:24px}
+.sp-ask{margin-top:18px;font-size:16px;color:var(--soft);text-align:center}
+.sp-ask a{font-weight:700}

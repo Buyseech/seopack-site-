@@ -28,7 +28,7 @@
 
 <link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css?v=1.1">
+<link rel="stylesheet" href="styles.css?v=1.2">
 
 <script type="application/ld+json">
 {
@@ -92,9 +92,9 @@
   <!-- HERO -->
   <section id="top" class="wrap sp-hero">
     <div class="sp-hero-copy">
-      <h1>Expert SEO guidance.<br><span>Your team does the work.</span></h1>
+      <h1><span class="ln">Expert SEO guidance.</span> <span class="yl">Your team does the work.</span></h1>
       <div class="slash" aria-hidden="true"></div>
-      <p class="sp-hero-sub">What to fix. What to change. What to write. In what order.</p>
+      <p class="sp-hero-sub">Every fix, every page, every priority, mapped out.</p>
       <p class="sp-lede">A senior SEO goes through your whole site and your whole market, then hands your team a plan they can follow step by step: every technical fix, every page to improve, every new page to write. <strong class="hl-y">No retainer, no guessing.</strong></p>
       <div class="sp-ctas">
         <a class="btn" href="#order">Get your SEO Pack · $1,990</a>
@@ -137,15 +137,8 @@
         <p class="eyebrow">The problem</p>
         <h2 id="problem-title" class="h2 h2--xl">Paying monthly.<br>Seeing nothing.<br><span>Told to wait.</span></h2>
       </div>
-      <div>
+      <div class="sp-prob-card">
         <p class="markets-lede">You pay an agency $2,000, $5,000, even $10,000 a month, and you have <strong class="hl-y">no idea what they&rsquo;re actually doing.</strong> Is a senior SEO on your account, or a junior who just started and is testing on your budget? When nothing moves, you get the good old &ldquo;SEO takes 6 to 12 months.&rdquo;</p>
-        <ul class="chips">
-          <li>Reports you can&rsquo;t make sense of</li>
-          <li>A junior learning on your budget</li>
-          <li>&ldquo;Give it 6 to 12 months&rdquo;</li>
-          <li>No idea what was actually done</li>
-          <li>Invoices go up, traffic doesn&rsquo;t</li>
-        </ul>
         <p class="sp-inhouse"><b>Doing SEO in-house?</b> You already pay developers, writers or VAs. What they&rsquo;re missing is a senior SEO telling them what matters most and what to do first. So they guess, and the site stays stuck.</p>
       </div>
     </div>
@@ -176,7 +169,7 @@
     <div class="results-head reveal">
       <p class="eyebrow">What you receive</p>
       <h2 id="files-title" class="h2">What lands <span>in your inbox.</span></h2>
-      <p class="sp-sub">Real files your team opens on Monday morning: Google Slides, Sheets and Docs, plus one PDF roadmap.</p>
+      <p class="sp-sub">Real files your team opens on Monday morning: clear PDF reports, plus spreadsheets they can work straight from.</p>
     </div>
     <div class="sp-file-grid reveal">
       <figure class="sp-file">
@@ -186,7 +179,7 @@
           <div class="sp-row"><span>Orphan pages</span><b class="p2">P2</b></div>
           <div class="sp-row"><span>Missing alt text</span><b class="p3">P3</b></div>
         </div>
-        <figcaption><h3>The audit</h3><p>Slides plus a resource sheet: one tab per issue, every affected URL listed.</p></figcaption>
+        <figcaption><h3>The audit</h3><p>A PDF report plus a resource sheet: one tab per issue, every affected URL listed.</p></figcaption>
       </figure>
       <figure class="sp-file">
         <div class="sp-mock sp-mock--table" aria-hidden="true">
@@ -238,7 +231,7 @@
   <section id="fit" class="wrap sp-fit" aria-labelledby="fit-title">
     <div class="results-head reveal">
       <p class="eyebrow">Is it a fit?</p>
-      <h2 id="fit-title" class="h2">Built for teams <span>that ship.</span></h2>
+      <h2 id="fit-title" class="h2">You have the people. <span>We give them the plan.</span></h2>
     </div>
     <div class="sp-fit-grid reveal">
       <div class="sp-fit-card">
@@ -274,15 +267,15 @@
       <ol class="sp-steps reveal">
         <li><span class="sp-step-n is-accent">01</span><h3>Order &amp; send your site</h3><p>Your URL, target markets and, ideally, Search Console access.</p></li>
         <li><span class="sp-step-n">02</span><h3>We dig in</h3><p>Full crawl, keyword research, competitors and every existing page.</p></li>
-        <li><span class="sp-step-n">03</span><h3>You get the pack</h3><p>Everything, plus the roadmap, within 7 business days.</p></li>
+        <li><span class="sp-step-n is-accent">03</span><h3>You get the pack</h3><p>Everything, plus the roadmap, within 7 business days.</p></li>
         <li><span class="sp-step-n">04</span><h3>Your team executes</h3><p>Developers fix, writers write, in the order the roadmap sets.</p></li>
-        <li><span class="sp-step-n">05</span><h3>Stop guessing</h3><p>Track progress against the plan and watch the right pages climb.</p></li>
+        <li><span class="sp-step-n is-accent">05</span><h3>Stop guessing</h3><p>Track progress against the plan and watch the right pages climb.</p></li>
       </ol>
     </div>
   </section>
 
   <!-- ALREADY SHIPPED -->
-  <section class="wrap sp-shipped" aria-labelledby="shipped-title">
+  <section class="wrap sp-shipped" aria-labelledby="shipped-title" hidden>
     <div class="results-head reveal">
       <p class="eyebrow">Packs already delivered</p>
       <h2 id="shipped-title" class="h2">Already <span>shipped.</span></h2>
@@ -323,7 +316,7 @@
           </div>
         </article>
       </div>
-      <p class="book reveal sp-center">The same team behind <a href="https://buyseech.com">Buyseech SEO</a>. Winner of the 2018 SEO Signals Lab ranking challenge and contributing author to <strong>Advanced SEO Tips 2025</strong>.</p>
+      <p class="book reveal sp-center">The same team behind <a href="https://buyseech.com">Buyseech SEO</a>. Winner of the 2018 SEO Signals Lab ranking challenge and contributing author to <a href="https://www.amazon.co.uk/s?k=Advanced+SEO+Tips+2025" target="_blank" rel="noopener"><strong>Advanced SEO Tips 2025</strong></a>.</p>
     </div>
   </section>
 
@@ -332,7 +325,7 @@
     <div class="sp-price-copy reveal">
       <p class="eyebrow">Pricing</p>
       <h2 id="pricing-title" class="h2 h2--xl">One pack.<br>One price.<br><span>No retainer.</span></h2>
-      <p>A senior SEO roadmap usually means a monthly retainer. Here it&rsquo;s a single payment, and the plan is yours to keep and run.</p>
+      <p>Senior SEOs usually only work on retainer. SEOpack gets you one for a single payment.</p>
     </div>
     <div class="sp-price-card reveal">
       <p class="sp-price-k">The SEO Pack</p>
@@ -369,38 +362,22 @@
     </div>
   </section>
 
-  <!-- ORDER FORM -->
+  <!-- ORDER -->
   <section id="order" class="review" aria-labelledby="order-title">
     <div class="review-glow" aria-hidden="true"></div>
     <div class="wrap review-grid">
       <div class="review-copy reveal">
         <h2 id="order-title" class="h2"><span class="ln">Stop guessing.</span> <span class="yl">Start fixing.</span></h2>
-        <p>Send your website. We&rsquo;ll confirm the pack fits your site and email you the next steps. If SEOpack isn&rsquo;t the right fit, Igor will tell you before you pay a cent.</p>
+        <p>One payment. Your full SEO plan within 7 business days. Your team takes it from there.</p>
       </div>
-      <!-- Submissions go to Web3Forms, which emails them to igor@buyseech.com (same account as buyseech.com). -->
+      <!-- CHECKOUT: replace the href below with the Wayfront checkout link. Every "Get your SEO Pack" button on the page scrolls here. -->
       <div class="form-col reveal">
-      <form id="review-form" class="form" action="https://api.web3forms.com/submit" method="post" data-endpoint="https://api.web3forms.com/submit">
-        <input type="hidden" name="access_key" value="5e293519-b2df-49e3-8759-4dc8aeafb958">
-        <input type="hidden" name="subject" value="New SEO Pack order from seopack.net">
-        <input type="hidden" name="from_name" value="SEOpack.net order form">
-        <label>Name
-          <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
-        </label>
-        <label>Email
-          <input type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
-        </label>
-        <label>Website
-          <input type="text" name="website" placeholder="https://yourbrand.com" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" required pattern="\s*\S+\.\S+\s*" title="Your website address, e.g. yourbrand.com">
-        </label>
-        <label>Markets &amp; languages
-          <input type="text" name="markets" placeholder="e.g. US, UK, Germany">
-        </label>
-        <div class="hp" aria-hidden="true"><label>Leave this empty <input type="text" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
-        <button class="btn" type="submit">Get my SEO Pack · $1,990</button>
-        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
-        <p class="form-note">Your details are only used to reply to you. <a href="/privacy">Privacy policy</a></p>
-      </form>
-      <p class="alt-below">Questions first? <a href="mailto:igor@buyseech.com">igor@buyseech.com</a></p>
+        <div class="sp-price-card sp-order-card">
+          <p class="sp-price-k">The SEO Pack</p>
+          <p class="sp-price"><b>$1,990</b><span>One-time</span></p>
+          <a class="btn sp-btn-full" id="checkout" href="mailto:igor@buyseech.com?subject=SEO%20Pack%20order">Get your SEO Pack</a>
+          <p class="sp-ask">Have questions or not sure yet? Email <a href="mailto:igor@buyseech.com">igor@buyseech.com</a></p>
+        </div>
       </div>
     </div>
   </section>
