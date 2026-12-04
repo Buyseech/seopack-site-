@@ -622,3 +622,9 @@ a:hover{color:var(--accent-hover)}
   .sp-hero2{padding-block:64px 72px}
   .sp-intro-copy .sp-ctas .btn{width:100%}
 }
+
+/* One-line section heading (two lines on phones) */
+.sp-oneline{container-type:inline-size;white-space:nowrap;font-size:min(4.6cqi,64px)}
+.sp-oneline .w{color:#fff}
+.sp-oneline .y{color:var(--accent)}
+@media (max-width:640px){.sp-oneline{white-space:normal;font-size:clamp(30px,8.6vw,44px)}.sp-oneline .w,.sp-oneline .y{display:block}}
