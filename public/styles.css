@@ -628,3 +628,7 @@ a:hover{color:var(--accent-hover)}
 .sp-oneline .w{color:#fff}
 .sp-oneline .y{color:var(--accent)}
 @media (max-width:640px){.sp-oneline{white-space:normal;font-size:clamp(30px,8.6vw,44px)}.sp-oneline .w,.sp-oneline .y{display:block}}
+.sp-oneline--keep{font-size:clamp(40px,5vw,64px)}
+@media (max-width:640px){.sp-oneline--keep{white-space:nowrap;font-size:clamp(28px,8.8vw,52px)}.sp-oneline--keep .w,.sp-oneline--keep .y{display:inline}}
+.sp-arrow{display:inline-block;width:1em;height:.5em;margin:0 .12em;vertical-align:.18em;color:var(--accent)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
