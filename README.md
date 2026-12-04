@@ -1,5 +1,7 @@
 # SEOpack.net
 
+Live at https://seopack.net (www.seopack.net redirects there). Dev address: https://seopack-site.buyseech.workers.dev
+
 One-page static sales site for SEOpack, a Buyseech SEO product. No build step: Cloudflare serves the files in `public/` as they are. Same setup as `Buyseech/buyseech-site`.
 
 ## Where things are
